@@ -1,0 +1,8 @@
+{
+  "type": "barbequesdelight:grilling",
+  "ingredient": "barbequesdelight:raw_salmon_skewer",
+  "result": {
+    "id": "barbequesdelight:grilled_salmon_skewer"
+  },
+  "time": 240
+}

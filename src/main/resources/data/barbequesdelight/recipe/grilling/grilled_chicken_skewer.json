@@ -1,0 +1,8 @@
+{
+  "type": "barbequesdelight:grilling",
+  "ingredient": "barbequesdelight:raw_chicken_skewer",
+  "result": {
+    "id": "barbequesdelight:grilled_chicken_skewer"
+  },
+  "time": 280
+}

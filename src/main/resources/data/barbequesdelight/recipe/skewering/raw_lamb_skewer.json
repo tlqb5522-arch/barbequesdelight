@@ -1,0 +1,9 @@
+{
+  "type": "barbequesdelight:skewering",
+  "tool": "minecraft:stick",
+  "ingredient": "#c:foods/raw_mutton",
+  "count": 4,
+  "result": {
+    "id": "barbequesdelight:raw_lamb_skewer"
+  }
+}

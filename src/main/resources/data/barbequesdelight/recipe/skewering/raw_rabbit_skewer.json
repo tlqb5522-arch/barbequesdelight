@@ -1,0 +1,11 @@
+{
+  "type": "barbequesdelight:skewering",
+  "tool": "minecraft:stick",
+  "ingredient": "minecraft:rabbit",
+  "count": 2,
+  "side": "#c:foods/cabbage",
+  "side_count": 2,
+  "result": {
+    "id": "barbequesdelight:raw_rabbit_skewer"
+  }
+}

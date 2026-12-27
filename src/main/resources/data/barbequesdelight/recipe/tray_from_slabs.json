@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "_": "#minecraft:wooden_slabs",
+    "/": "minecraft:stick"
+  },
+  "pattern": [
+    "/_/"
+  ],
+  "result": {
+    "id": "barbequesdelight:tray"
+  }
+}

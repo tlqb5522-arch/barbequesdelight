@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl"
+  },
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredients": [
+    "farmersdelight:tomato_sauce",
+    "minecraft:sugar",
+    "#c:foods/onion"
+  ],
+  "result": {
+    "id": "barbequesdelight:barbeque_sauce"
+  }
+}

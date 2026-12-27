@@ -1,0 +1,11 @@
+{
+  "type": "barbequesdelight:skewering",
+  "tool": "minecraft:stick",
+  "ingredient": "minecraft:potato",
+  "count": 2,
+  "side": "#c:foods/raw_bacon",
+  "side_count": 2,
+  "result": {
+    "id": "barbequesdelight:raw_potato_skewer"
+  }
+}

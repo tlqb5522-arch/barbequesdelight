@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "barbequesdelight",
+  "version": "${version}",
+  "name": "Barbeque's Delight",
+  "description": "Grill skewers over a fire and season them. An add-on for Farmer's Delight.",
+  "authors": [
+    "MaoMao",
+    "lcy0x1"
+  ],
+  "contributors": [
+    "Bao (Fabric 26.4)"
+  ],
+  "contact": {
+    "sources": "https://github.com/Minecraft-LightLand/BarbequesDelight"
+  },
+  "license": "MIT",
+  "icon": "assets/barbequesdelight/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.mao.barbequesdelight.BarbequesDelight"
+    ],
+    "client": [
+      "com.mao.barbequesdelight.client.BarbequesDelightClient"
+    ],
+    "jei_mod_plugin": [
+      "com.mao.barbequesdelight.client.BBQJeiPlugin"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*",
+    "farmersdelight": ">=26.4-3.6.32"
+  }
+}

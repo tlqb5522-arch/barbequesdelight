@@ -1,0 +1,8 @@
+{
+  "type": "barbequesdelight:grilling",
+  "ingredient": "barbequesdelight:raw_cod_skewer",
+  "result": {
+    "id": "barbequesdelight:grilled_cod_skewer"
+  },
+  "time": 240
+}

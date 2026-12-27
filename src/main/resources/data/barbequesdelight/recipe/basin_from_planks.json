@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "#minecraft:planks",
+    "_": "#minecraft:wooden_slabs"
+  },
+  "pattern": [
+    "# #",
+    "___"
+  ],
+  "result": {
+    "id": "barbequesdelight:basin"
+  }
+}

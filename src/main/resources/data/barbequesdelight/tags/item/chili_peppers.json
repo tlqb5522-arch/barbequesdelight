@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "#c:crops/chili_pepper",
+      "required": false
+    },
+    {
+      "id": "#c:foods/chili_pepper",
+      "required": false
+    },
+    {
+      "id": "#c:foods/vegetables/chili_pepper",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:pepper_powder",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "barbequesdelight:grilling",
+  "ingredient": "barbequesdelight:raw_rabbit_skewer",
+  "result": {
+    "id": "barbequesdelight:grilled_rabbit_skewer"
+  },
+  "time": 280
+}

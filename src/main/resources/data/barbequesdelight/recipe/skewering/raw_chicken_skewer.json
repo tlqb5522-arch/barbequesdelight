@@ -1,0 +1,11 @@
+{
+  "type": "barbequesdelight:skewering",
+  "tool": "minecraft:stick",
+  "ingredient": "#c:foods/raw_chicken",
+  "count": 2,
+  "side": "#c:foods/onion",
+  "side_count": 2,
+  "result": {
+    "id": "barbequesdelight:raw_chicken_skewer"
+  }
+}

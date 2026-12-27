@@ -1,0 +1,12 @@
+{
+  "type": "barbequesdelight:combine",
+  "category": "misc",
+  "ingredients": [
+    "#c:foods/bread",
+    "#barbequesdelight:grilled_skewers",
+    "#c:foods/cabbage"
+  ],
+  "result": {
+    "id": "barbequesdelight:kebab_wrap"
+  }
+}

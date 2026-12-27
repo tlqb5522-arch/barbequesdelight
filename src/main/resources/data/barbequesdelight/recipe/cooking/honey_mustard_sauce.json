@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl"
+  },
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredients": [
+    "minecraft:honey_bottle",
+    "#barbequesdelight:mustard"
+  ],
+  "result": {
+    "id": "barbequesdelight:honey_mustard_sauce"
+  }
+}

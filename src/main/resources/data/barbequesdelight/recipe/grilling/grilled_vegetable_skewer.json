@@ -1,0 +1,8 @@
+{
+  "type": "barbequesdelight:grilling",
+  "ingredient": "barbequesdelight:raw_vegetable_skewer",
+  "result": {
+    "id": "barbequesdelight:grilled_vegetable_skewer"
+  },
+  "time": 160
+}

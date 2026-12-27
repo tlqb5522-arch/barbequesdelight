@@ -1,0 +1,11 @@
+{
+  "type": "barbequesdelight:skewering",
+  "tool": "minecraft:stick",
+  "ingredient": "#c:foods/vegetable",
+  "count": 2,
+  "side": "#c:foods/fruit",
+  "side_count": 2,
+  "result": {
+    "id": "barbequesdelight:raw_vegetable_skewer"
+  }
+}

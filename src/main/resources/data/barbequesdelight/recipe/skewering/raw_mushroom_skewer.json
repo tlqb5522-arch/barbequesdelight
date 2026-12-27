@@ -1,0 +1,9 @@
+{
+  "type": "barbequesdelight:skewering",
+  "tool": "minecraft:stick",
+  "ingredient": "minecraft:brown_mushroom",
+  "count": 4,
+  "result": {
+    "id": "barbequesdelight:raw_mushroom_skewer"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "barbequesdelight:grilling",
+  "ingredient": "barbequesdelight:raw_potato_skewer",
+  "result": {
+    "id": "barbequesdelight:grilled_potato_skewer"
+  },
+  "time": 280
+}

@@ -1,0 +1,11 @@
+{
+  "type": "barbequesdelight:skewering",
+  "tool": "minecraft:stick",
+  "ingredient": "#c:foods/raw_salmon",
+  "count": 2,
+  "side": "#c:foods/tomato",
+  "side_count": 2,
+  "result": {
+    "id": "barbequesdelight:raw_salmon_skewer"
+  }
+}

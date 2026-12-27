@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#barbequesdelight:chili_peppers",
+    "#barbequesdelight:chili_peppers",
+    "#barbequesdelight:chili_peppers",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "barbequesdelight:chili_powder"
+  }
+}

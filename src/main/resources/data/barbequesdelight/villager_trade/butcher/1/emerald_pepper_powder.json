@@ -1,0 +1,12 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 12
+  },
+  "gives": {
+    "id": "barbequesdelight:pepper_powder"
+  },
+  "max_uses": 4,
+  "reputation_discount": 0.05,
+  "xp": 4
+}

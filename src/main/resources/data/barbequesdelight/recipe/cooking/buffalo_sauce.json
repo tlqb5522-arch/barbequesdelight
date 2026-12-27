@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl"
+  },
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredients": [
+    "#barbequesdelight:chili_peppers",
+    "#barbequesdelight:chili_peppers",
+    "#c:drinks/milk"
+  ],
+  "result": {
+    "id": "barbequesdelight:buffalo_sauce"
+  }
+}
